@@ -3,17 +3,32 @@ name : My First workflow
 on: push
 
 jobs:
-  hello:
+  job1:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Before Checkout
-        run: ls -la 
       
       - name:  Checkout Source code
         uses: actions/checkout@v4
 
-      - name: After Checkout
-        run: ls -la 
+      - name: Create File
+        run: echo "Hello from Job 1" > demo.txt
+
+      - name: Inspect Machine
+        runs: |
+          hostname
+          ls -la
+
+job2:
+  
+  runs-on: ubuntu-latest
+  
+  steps:
+    - name: Inspect Machine
+      runs : |
+        hostname
+        ls -la
+      
+
       
         
