@@ -19,16 +19,16 @@ jobs:
           hostname
           ls -la
 
-job2:
-  
-  runs-on: ubuntu-latest
-  
-  steps:
-    - name: Inspect Machine
-      runs : |
-        hostname
-        ls -la
-      
-
-      
+  job2:
+    
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Inspect Machine
+        runs : |
+          hostname
+          ls -la
         
+
+        
+          
