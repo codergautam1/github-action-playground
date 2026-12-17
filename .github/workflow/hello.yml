@@ -1,0 +1,20 @@
+name : My First workflow
+
+on: push
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Say hello
+        run: echo "hello world"
+
+      - name: Check current Users
+        run: whoami
+
+      - name: check working Directory
+        run: pwd
+
+      - name: checking Os
+        run: cat /etc/os-release
