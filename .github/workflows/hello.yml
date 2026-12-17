@@ -18,3 +18,15 @@ jobs:
 
       - name: checking Os
         run: cat /etc/os-release
+
+      - name: check cpu info
+        run: lscpu
+
+      - name: check RAM
+        run: free -h
+      
+      - name: check disk space
+        run: df -h
+
+      - name: check hostname
+        run: hostname 
