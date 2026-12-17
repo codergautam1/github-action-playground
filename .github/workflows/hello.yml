@@ -7,29 +7,13 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Say hello
-        run: echo "hello world"
-
-      - name: Check current Users
-        run: whoami
-
-      - name: check working Directory
-        run: pwd
-
-      - name: checking Os
-        run: cat /etc/os-release
-
-      - name: check cpu info
-        run: lscpu
-
-      - name: check RAM
-        run: free -h
+      - name: Before Checkout
+        run: ls -la 
       
-      - name: check disk space
-        run: df -h
+      - name:  Checkout Source code
+        run: actions/checkout@v4
 
-      - name: check hostname
-        run: hostname 
-
-      - name: list files in the directory
-        run: ls -la
+      - name: After Checkout
+        run: ls -la 
+      
+        
