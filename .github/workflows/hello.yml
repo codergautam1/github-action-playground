@@ -30,3 +30,6 @@ jobs:
 
       - name: check hostname
         run: hostname 
+
+      - name: list files in the directory
+        run: ls -la
